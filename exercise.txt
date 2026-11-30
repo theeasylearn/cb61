@@ -202,15 +202,27 @@ E D C B A
 1
 
 8)
-          1
-         2  1
-        2  1  2
-       1  2  1  2
-      1  2  1  2  1
-
-9) write a program to findout whether given number is strong number or not. 
-
-
+           1
+          2  1
+         2  1  2
+        1  2  1  2
+       1  2  1  2  1
+8.2)
+       * * * * *
+        * * * * 
+         * * * 
+          * * 
+           *  
+8.3
+       * * * * *
+        * * * * 
+         * * * 
+          * * 
+           * 
+          * * 
+         * * * 
+        * * * * 
+       * * * * *
 array 
 ----------
 write a program to accept 6 person weight from user. and display it. use float array and while loop for input and do while for output. 
