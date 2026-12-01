@@ -225,14 +225,13 @@ E D C B A
        * * * * *
 array 
 ----------
-write a program to accept 6 person weight from user. and display it. use float array and while loop for input and do while for output. 
+1) write a program to accept 6 person's weight from user. and display it. use float array and while loop for input and do while for output. 
 
-write a program to accept 10 person income from user. and display it. use long array and while do while loop for input and while for output. 
+2) write a program to accept 10 person income from user. and display it. use long array and  do while loop for input and while for output. 
 
+3) write a program to findout coolest day in january in bhavnagar from array which has every day temperature
 
-1) write a program to findout coolest day in january in bhavnagar from array which has temperature
-
-2) write a program to findout given value existing in array or not. 
+4) write a program to findout given value exist in array or not. 
 array : 10 20 30 40 50 
 value : 20
 output : Found at 2nd position 
@@ -240,7 +239,7 @@ output : Found at 2nd position
 value : 25 
 output : value not found 
 
-3) write a program are two array is same or not 
+5) write a program are two array is same or not 
 array-1 : 10 20 30 40 50
 array-2 : 10 20 30 40 50
 output : both array are same
@@ -249,18 +248,17 @@ array-1 : 10 20 30 40 50
 array-2 : 10 20 35 40 50
 output : both array are not same 
 
+6) write a program to count consonant in given string. 
+7) write a program to count digits in given string. 
+8) write a program to count vowels, consonant and digits and words in given string 
 
-2) write a program to count consonant in given string. 
-3) write a program to count digits in given string. 
-4) write a program to count vowels, consonant and digits and words in given string 
+9) write a program to convert lowercase string into uppercase string. 
 
-5) write a program to convert lowercase string into uppercase string. 
-
-6) write a program to convert lowercase letter into uppercase and uppercase letter into lowercase. 
+10) write a program to convert lowercase letter into uppercase and uppercase letter into lowercase. 
    line = Good Morning 
    line2 = gOOD mORNING
 
-7) write a program to copy one string into another string 
+11) write a program to copy one string into another string 
 
 2d array
 ---------- 
